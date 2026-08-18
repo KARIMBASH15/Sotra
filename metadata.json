@@ -1,0 +1,6 @@
+{
+  "name": "SOTRA FASHION - متجر سترة فاشون ولوحة التحكم",
+  "description": "متجر أزياء وملابس رياضية فاخر مع لوحة تحكم ذكية، إدارة متقدمة للمخزون وتحديث الكميات آلياً، كشف قرب النفاذ، إلغاء الطلبات وإرجاع المخزون، ونظام كوبونات الخصم والشحن المجاني.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
